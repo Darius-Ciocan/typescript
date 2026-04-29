@@ -1,0 +1,20 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "Practica de TypeScript con modulos de logica pura y modelado de dominio.",
+  "main": "dist/modulo-1/src/index.js",
+  "scripts": {
+    "modulo1": "tsx modulo-1/src/index.ts",
+    "modulo2": "tsx modulo-2/src/index.ts",
+    "build": "tsc -p modulo-1/tsconfig.json && tsc -p modulo-2/tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
